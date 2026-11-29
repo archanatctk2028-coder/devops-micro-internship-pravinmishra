@@ -132,7 +132,7 @@ Filter Jira work by the `frontend` and `devops` labels and review Stories with S
 
 #### Screenshot 11 — Filter for label = devops showing the filtered results
 
-Add your screenshot here.
+<img width="1317" height="437" alt="image" src="https://github.com/user-attachments/assets/d840c50d-6027-4aab-aa31-2c1dd6f66851" />
 
 ---
 
