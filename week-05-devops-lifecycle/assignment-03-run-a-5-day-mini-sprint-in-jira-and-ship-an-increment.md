@@ -73,7 +73,8 @@ Update the footer so the deployment date is generated automatically (or updated 
 
 #### Screenshot 7 — Code editor showing the footer and date logic or deployment-time template snippet
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/24403bca-fe9f-421a-9079-92c399ba1ebb" />
+
 
 ---
 
