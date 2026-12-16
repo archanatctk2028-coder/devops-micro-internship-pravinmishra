@@ -90,7 +90,8 @@ Add your screenshot here.
 
 #### Screenshot 9 — README snippet documenting the footer and date behavior
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6c2c9a20-f655-43a4-ae0d-781ec745a8d8" />
+
 
 ---
 
