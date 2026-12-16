@@ -51,7 +51,7 @@ Add the required footer text (`Pravin Mishra Portfolio v1.0 — Deployed on <DD 
 
 #### Screenshot 4 — Successful Git commit output
 
-Add your screenshot here.
+<img width="1288" height="642" alt="image" src="https://github.com/user-attachments/assets/ce857a79-0ac0-4feb-968e-96ea273eb8c7" />
 
 ---
 
