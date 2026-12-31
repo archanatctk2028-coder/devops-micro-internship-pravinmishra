@@ -72,7 +72,9 @@ Create at least six Stories under the Epic, estimate each with 1, 2, or 3 story 
 
 #### Screenshot 4 — Backlog showing the Epic and at least six Stories under it
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0de5e041-9621-4bb1-89e7-3706ef8bf000" />
+
+<img width="717" height="712" alt="Screenshot 2026-12-31 122813" src="https://github.com/user-attachments/assets/dac9d0d3-9c1e-46bb-b17e-d4453349d548" />
 
 ---
 
