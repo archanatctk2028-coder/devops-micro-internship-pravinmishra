@@ -166,7 +166,7 @@ Implement one small UI-only Story from Sprint 1, commit it, deploy it live, and 
 
 #### Screenshot 12 — Live URL in the browser showing the UI change, with the URL visible
 
-Add your screenshot here.
+<img width="848" height="530" alt="image" src="https://github.com/user-attachments/assets/42376e86-902a-4edf-b0df-5a7abd15404b" />
 
 ---
 
