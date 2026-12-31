@@ -164,7 +164,8 @@ Add your screenshot here.
 
 #### Screenshot 17 — Final EC2 browser view showing the complete footer requirement
 
-Add your screenshot here.
+<img width="1160" height="742" alt="image" src="https://github.com/user-attachments/assets/44441fbd-0280-4104-b877-9d0c963f3e5d" />
+
 
 ---
 
