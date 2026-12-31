@@ -152,7 +152,7 @@ Record a two-to-three-minute demo video of the shipped footer, add a retrospecti
 
 #### Screenshot 15 — Burndown Chart for Sprint 1
 
-Add your screenshot here.
+<img width="1191" height="606" alt="image" src="https://github.com/user-attachments/assets/a006db8c-0bbe-49b7-87d6-6b9f9d12dafc" />
 
 ---
 
