@@ -124,7 +124,8 @@ Add your screenshot here.
 
 #### Screenshot 8 — One Story showing the Sub-tasks created
 
-Add your screenshot here.
+<img width="1368" height="365" alt="image" src="https://github.com/user-attachments/assets/4f9f7140-5428-45a7-a15c-04237f2e5f5b" />
+
 
 ---
 
