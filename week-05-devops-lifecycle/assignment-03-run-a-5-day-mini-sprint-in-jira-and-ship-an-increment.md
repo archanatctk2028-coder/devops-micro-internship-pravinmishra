@@ -197,7 +197,7 @@ https://lnkd.in/p/dCpJvGEC
 
 #### LinkedIn Screenshot 1 — Published LinkedIn post showing the post content and at least one required link or proof image
 
-Add your screenshot here.
+<img width="1262" height="867" alt="image" src="https://github.com/user-attachments/assets/c3c3028f-3714-49c9-88de-e45da3394562" />
 
 ---
 
