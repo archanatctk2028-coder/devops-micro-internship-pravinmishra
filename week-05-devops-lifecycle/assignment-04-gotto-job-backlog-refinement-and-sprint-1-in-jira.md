@@ -180,7 +180,8 @@ Add a retro comment covering what went well, what to improve, one Scrum pillar o
 
 #### Screenshot 13 — Jira retro comment visible
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7716f2fd-0d7e-4e6b-aa28-7884a2d952c7" />
+
 
 ---
 
