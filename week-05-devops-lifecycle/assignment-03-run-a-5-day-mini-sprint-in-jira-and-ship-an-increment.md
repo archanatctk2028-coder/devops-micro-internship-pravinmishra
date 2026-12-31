@@ -158,7 +158,8 @@ Record a two-to-three-minute demo video of the shipped footer, add a retrospecti
 
 #### Screenshot 16 — Jira retrospective comment
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/91a68126-f568-4d2e-a192-5e4768cafc2e" />
+
 
 ---
 
