@@ -153,7 +153,7 @@ Implement one small UI-only Story from Sprint 1, commit it, deploy it live, and 
 
 #### Screenshot 10 — Jira board showing the Story moved to Done
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/99888c83-0b63-4f34-af9f-f5b3ad470e93" />
 
 ---
 
