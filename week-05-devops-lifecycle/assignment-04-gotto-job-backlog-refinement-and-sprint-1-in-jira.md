@@ -95,7 +95,8 @@ Confirm the Story Points (1, 2, or 3) for each Story and record brief reasoning 
 
 #### Screenshot 6 — Backlog showing Story Points visible, or two or three Stories opened showing their points
 
-Add your screenshot here.
+<img width="1552" height="753" alt="image" src="https://github.com/user-attachments/assets/514c7787-5d45-4d33-aa7c-9bf846f95327" />
+
 
 ---
 
