@@ -159,7 +159,8 @@ Implement one small UI-only Story from Sprint 1, commit it, deploy it live, and 
 
 #### Screenshot 11 — Git commit output
 
-Add your screenshot here.
+<img width="1285" height="387" alt="image" src="https://github.com/user-attachments/assets/d10e1f68-a1db-47c3-a3e6-58cfdacf9d91" />
+
 
 ---
 
