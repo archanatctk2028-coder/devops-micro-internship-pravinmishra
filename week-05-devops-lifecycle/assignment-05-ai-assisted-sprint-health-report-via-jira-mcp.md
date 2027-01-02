@@ -43,7 +43,8 @@ Create or update `.mcp.json` at your project root with a Jira MCP server block, 
 
 #### Screenshot 2 — `.mcp.json` open in VS Code showing the Jira server configuration
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2bda4326-24c7-4a77-aff7-7d3617b1d888" />
+
 
 ### Notes You Must Write (Very Important):
 
