@@ -135,7 +135,8 @@ Create a `/sprint-health` skill restricted to read-only Jira tools plus `Read`, 
 
 #### Screenshot 7 — `/sprint-health` output showing the full triage report against your real sprint
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7ec7553b-e393-4e59-ab71-f8e1dde04edc" />
+
 
 ### Notes You Must Write (Very Important):
 
