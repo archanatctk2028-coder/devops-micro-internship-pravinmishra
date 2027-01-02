@@ -75,7 +75,14 @@ Add your Jira site URL, account email, and API token to `.claude/settings.local.
 
 Why must JIRA_API_TOKEN live in settings.local.json and never in .mcp.json?
 
-Add your answer here
+
+`JIRA_API_TOKEN` must be stored in `settings.local.json` because it contains sensitive authentication information. This file is used to store local environment variables and can be kept private on the developer's machine.
+
+The `.mcp.json` file contains the MCP server configuration, which may be shared with other team members or committed to GitHub.
+
+Keeping the API token in `settings.local.json` helps prevent accidental exposure of credentials, protects the Jira account, and follows security best practices.
+
+**In short:** `.mcp.json` stores server configuration, while `settings.local.json` stores private credentials.
 
 ---
 
