@@ -142,11 +142,11 @@ Create a `/sprint-health` skill restricted to read-only Jira tools plus `Read`, 
 
 1. Which Jira MCP tools does this skill's allowed-tools list include, and which mutating tools (create issue, update issue, transition issue, add comment) does it deliberately exclude?
 
-Add your answer here
+The skill allows only read-only Jira MCP tools to retrieve sprint and issue information, along with the Read tool. It deliberately excludes mutating tools such as create issue, update issue, transition issue, and add comment to prevent accidental changes to Jira data.
 
 2. Why does a Scrum Master need this restriction more than almost any other role in this course?
 
-Add your answer here
+A Scrum Master monitors sprint progress, identifies blockers, and supports the team. The role requires observing and reporting accurate information without changing team tasks or sprint data. Read-only access prevents accidental modifications and maintains transparency and trust.
 
 ---
 
