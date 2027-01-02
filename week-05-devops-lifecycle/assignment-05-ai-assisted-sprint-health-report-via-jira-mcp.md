@@ -130,7 +130,8 @@ Create a `/sprint-health` skill restricted to read-only Jira tools plus `Read`, 
 
 #### Screenshot 6 — `SKILL.md` frontmatter showing `allowed-tools` limited to read-only Jira tools plus `Read`, with `disable-model-invocation: true`
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0f7c3fab-ec9f-4e37-a673-eb259fd332bf" />
+
 
 #### Screenshot 7 — `/sprint-health` output showing the full triage report against your real sprint
 
