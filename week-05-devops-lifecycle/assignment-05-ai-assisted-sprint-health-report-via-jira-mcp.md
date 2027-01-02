@@ -110,7 +110,7 @@ Ask Claude to list the issues in your current active sprint through the Jira MCP
 
 #### Screenshot 5 — Claude's response showing the live sprint issue list retrieved via Jira MCP
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cdc5b017-0e86-4c12-8f0c-5cae43ed437c" />
 
 ### Notes You Must Write (Very Important):
 
