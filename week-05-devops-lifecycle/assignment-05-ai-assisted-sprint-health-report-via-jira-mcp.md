@@ -27,7 +27,9 @@ Generate an API token from your Atlassian account that the MCP server will use t
 
 Why does the MCP server need your site URL and account email in addition to the token?
 
-Add your answer here
+The MCP server needs the site URL to identify the correct Jira or Atlassian instance and connect to the right workspace. It needs the account email to identify and authenticate the specific user associated with that account. The API token acts as the authentication credential, while the site URL and email tell the MCP server where to connect and which account to access.
+
+All three details are required to establish the correct and secure connection.
 
 ---
 
