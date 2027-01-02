@@ -20,7 +20,8 @@ Generate an API token from your Atlassian account that the MCP server will use t
 
 #### Screenshot 1 — Jira API token creation confirmation page showing the token name, with the token value not visible
 
-Add your screenshot here.
+<img width="1767" height="892" alt="image" src="https://github.com/user-attachments/assets/7f285700-a446-4946-857e-42e0a77da3c5" />
+
 
 ### Notes You Must Write (Very Important):
 
