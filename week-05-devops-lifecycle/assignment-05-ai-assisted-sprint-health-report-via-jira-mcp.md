@@ -50,11 +50,12 @@ Create or update `.mcp.json` at your project root with a Jira MCP server block, 
 
 Compare this jira block to the github block from Week 2 Assignment 5. The GitHub server ran via npx (a Node.js package); this one runs via uvx (a Python package) — what stays exactly the same shape despite that difference, and why doesn't Claude Code care which language a given MCP server is written in?
 
+
 The Jira and GitHub MCP server configurations follow the same basic structure in `.mcp.json`. Both use the `mcpServers` object, a server name, and configuration details such as the command and arguments.
 
 The main difference is that the GitHub server runs using `npx` (Node.js), while the Jira server runs using `uvx` (Python).
 
-Claude Code does not care which programming language is used because MCP provides a standard communication protocol. It communicates with both servers through the same MCP interface, regardless of their implementation language. This makes MCP flexible and language-independent.
+Claude Code does not care which programming language is used because MCP provides a standard communication protocol. It communicates with both servers through the same MCP interface, regardless of their implementation language. This makes MCP flexible and language- independent.
 ---
 
 # Task 3 — Add Your Credentials to settings.local.json
