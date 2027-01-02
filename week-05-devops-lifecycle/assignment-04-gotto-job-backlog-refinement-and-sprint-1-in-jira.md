@@ -197,13 +197,13 @@ Publish a LinkedIn post about what you delivered, including your live URL, three
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/d-EdsvsF
 
 ---
 
 #### Screenshot 14 — Published LinkedIn post
 
-Add your screenshot here.
+<img width="1310" height="976" alt="image" src="https://github.com/user-attachments/assets/e72c516d-6153-422d-93a9-ce21258c64ea" />
 
 ---
 
