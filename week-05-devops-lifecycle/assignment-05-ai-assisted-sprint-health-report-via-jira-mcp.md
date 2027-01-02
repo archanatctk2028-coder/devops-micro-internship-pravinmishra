@@ -116,7 +116,7 @@ Add your screenshot here.
 
 How did you confirm this was real board data and not something Claude guessed?
 
-Add your answer here
+I confirmed it was real board data by checking the Jira board directly. I compared Claude’s output with the actual issues, their titles, statuses, and story points in Jira. The details matched the board, so I knew Claude was retrieving real Jira data instead of guessing.
 
 ---
 
