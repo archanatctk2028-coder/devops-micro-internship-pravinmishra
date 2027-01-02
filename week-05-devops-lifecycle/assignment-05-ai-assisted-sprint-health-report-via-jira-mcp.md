@@ -68,7 +68,8 @@ Add your Jira site URL, account email, and API token to `.claude/settings.local.
 
 #### Screenshot 3 — `settings.local.json` open in VS Code showing the `env` section, with the actual token value blurred or covered
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cec65fec-f943-4d48-9e7a-f946ea5034db" />
+
 
 ### Notes You Must Write (Very Important):
 
